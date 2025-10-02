@@ -1,0 +1,44 @@
+# Java
+*.class
+*.jar
+*.war
+*.ear
+*.log
+.DS_Store
+
+# Maven
+app/target/
+app/pom.xml.tag
+app/pom.xml.releaseBackup
+app/pom.xml.versionsBackup
+app/pom.xml.next
+app/release.properties
+app/dependency-reduced-pom.xml
+app/buildNumber.properties
+app/.mvn/timing.properties
+
+# IDE
+.idea/
+*.iws
+*.iml
+*.ipr
+.vscode/
+.settings/
+.project
+.classpath
+
+# Spring Boot
+app/HELP.md
+app/spring-boot-*.log
+
+# Docker volumes
+opensearch/data/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+*.env.local
+

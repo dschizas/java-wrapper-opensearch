@@ -1,0 +1,17 @@
+server:
+  port: 8080
+
+opensearch:
+  host: localhost
+  port: 9200
+  scheme: http
+
+spring:
+  application:
+    name: opensearch-app
+
+logging:
+  level:
+    root: INFO
+    com.example: DEBUG
+
